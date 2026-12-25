@@ -1,4 +1,4 @@
-# Hi, I'm Lalith Vikram! 👋
+# Hi, I'm Lalith S! 👋
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Network+Engineer;Cloud+Automation+Enthusiast;Ethical+Hacker+%7C+Cybersecurity" alt="Typing Animation" />
